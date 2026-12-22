@@ -10,6 +10,13 @@ class MilGuardDelegate extends WatchUi.BehaviorDelegate {
         _view = view;
     }
 
+    // MENU button (long-press UP, or long-press on touchscreens):
+    // switch altitude between m/km and feet
+    function onMenu() as Boolean {
+        _view.toggleAltUnits();
+        return true;
+    }
+
     // DOWN button, or swipe up on touchscreens
     function onNextPage() as Boolean {
         _view.nextPage();
