@@ -1,0 +1,6 @@
+{
+ "name": "MilGuard",
+ "short": "MGRS grid, compass azimuth, altitude and Zulu time on one watch screen",
+ "description": "I made MilGuard because I wanted my position and heading readable at a glance, without menus. Open it, wait for a GPS lock, and the main screen shows a 10-digit MGRS grid with the grid zone and 100 km square, a live azimuth from the watch compass, altitude, local and Zulu time, Julian date and battery level. GPS quality is shown by color: green for a good fix, yellow for usable, red for no GPS.\n\nFrom the main screen, scroll with the up/down buttons or swipe to page through three reference cards: 9-Line MEDEVAC, SALUTE and LACE. The menu button switches altitude between meters and feet, and the choice is remembered. The layout adapts to the watch, including Instinct models, and the colors are muted with high contrast.\n\nAccuracy depends on your watch's GPS and compass calibration, so always confirm important positions with a map and compass. MilGuard is an independent app and is not affiliated with or endorsed by any government or military organization.\n\nIndependent app by Peakframe. Not affiliated with, sponsored by, or endorsed by the U.S. Army or the Department of Defense.",
+ "whats_new": ""
+}
