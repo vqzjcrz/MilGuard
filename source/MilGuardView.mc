@@ -1,4 +1,5 @@
 
+import Toybox.Application;
 import Toybox.Graphics;
 import Toybox.WatchUi;
 import Toybox.System;
@@ -122,6 +123,16 @@ private function setPage(page as Number) as Void {
     } else if (!wasMain && page == 0) {
         startLive();
     }
+    WatchUi.requestUpdate();
+}
+
+// Altitude units: false = m/km (default), true = feet. Saved on the watch.
+function useFeet() as Boolean {
+    return Application.getApp().getProperty("altFeet") == true;
+}
+
+function toggleAltUnits() as Void {
+    Application.getApp().setProperty("altFeet", !useFeet());
     WatchUi.requestUpdate();
 }
 
@@ -342,7 +353,9 @@ private function drawDataBlock(dc as Dc) as Void {
     var altShort = "ALT --";
     var alt = _altitude;
     if (alt != null) {
-        if (alt >= 1000.0) {
+        if (useFeet()) {
+            altShort = (alt * 3.28084).format("%d") + "ft";
+        } else if (alt >= 1000.0) {
             altShort = (alt / 1000.0).format("%.2f") + "km";
         } else {
             altShort = alt.format("%.1f") + "m";
